@@ -2,7 +2,7 @@
 
 An industry-standard, production-ready full-stack application that leverages open-source LLMs through an OpenAI-compatible SDK architecture. This project generates catchy, SEO-friendly product descriptions and structured feature lists based on user inputs.
 
-## 🚀 Key Architectural Highlights (Interview-Ready)
+## 🚀 Key Architectural Highlights
 
 *   **OpenAI SDK Abstracted Integration**: Built using the official `openai` Node.js client. The backend architecture is designed to swap providers (e.g., from OpenRouter/Llama-3 to official OpenAI GPT-4o) by changing a single environment variable, showcasing enterprise modularity.
 *   **Security-First Architecture**: Strictly adheres to security guidelines by keeping API keys encapsulated in the Node.js backend using `.env` files. Zero leakage risk on frontend exposure.
@@ -51,7 +51,7 @@ cd backend
 npm install
 ```
 
-Create a `.env` file inside the `backend/` directory and add your secret token:
+Create a `.env` file inside the `backend/` directory and add secret token:
 ```env
 PORT=5000
 OPENROUTER_API_KEY=your_actual_free_openrouter_api_key_here
@@ -78,7 +78,7 @@ npm run dev
 
 ---
 
-## 💡 Engineering Decisions Shared During Interviews
+## 💡 Engineering Decisions Shared 
 
 1.  **Why Vite instead of Create-React-App (CRA)?**
     CRA uses Webpack, which relies on a heavy crawl and build step during development. Vite leverages Native ESM and Esbuild, cutting initialization time to under a second and providing near-instantaneous Hot Module Replacement (HMR).
